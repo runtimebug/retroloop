@@ -1,0 +1,31 @@
+{
+	"compilerOptions": {
+		// Shared strict settings
+		"strict": true,
+		"strictNullChecks": true,
+		"noImplicitAny": true,
+		"strictBindCallApply": true,
+		"forceConsistentCasingInFileNames": true,
+		"noFallthroughCasesInSwitch": true,
+		"noUnusedLocals": true,
+		"noUnusedParameters": true,
+		"noImplicitReturns": true,
+
+		// Common settings
+		"esModuleInterop": true,
+		"skipLibCheck": true,
+		"allowSyntheticDefaultImports": true,
+		"isolatedModules": true,
+		"declaration": true,
+		"declarationMap": true,
+		"sourceMap": true,
+		"incremental": true,
+
+		// Modern JS/TS (can be overridden by child configs)
+		"target": "ES2023",
+
+		// Path aliases for shared package
+		"baseUrl": "."
+	},
+	"exclude": ["**/node_modules", "**/dist", "**/build", "**/.next", "**/out"]
+}

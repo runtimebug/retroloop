@@ -1,0 +1,40 @@
+# yarn
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+# node_modules
+node_modules
+
+# Builds
+dist/
+build/
+out/
+.next/
+
+# Environment variables
+.env
+.env*.local
+.env.production
+
+# Debug logs
+yarn-debug.log*
+yarn-error.log*
+
+# IDE
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Coverage
+coverage/
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Husky
+.husky/_

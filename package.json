@@ -1,0 +1,67 @@
+{
+	"name": "retroloop",
+	"version": "1.0.0",
+	"description": "A real-time collaborative sprint retrospective application built with Next.js, NestJS, and WebSockets",
+	"author": "runtimebug (https://runtimebug.com)",
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/runtimebug/retroloop.git"
+	},
+	"homepage": "https://github.com/runtimebug/retroloop",
+	"bugs": {
+		"url": "https://github.com/runtimebug/retroloop/issues"
+	},
+	"keywords": [
+		"retrospective",
+		"agile",
+		"scrum",
+		"collaboration",
+		"real-time",
+		"websockets",
+		"sprint",
+		"team"
+	],
+	"packageManager": "yarn@4.12.0",
+	"engines": {
+		"node": ">=24.0.0"
+	},
+	"workspaces": [
+		"apps/*",
+		"packages/*"
+	],
+	"scripts": {
+		"dev:back": "yarn workspace back start:dev",
+		"build:back": "yarn workspace back build",
+		"dev:front": "yarn workspace front dev",
+		"build:front": "yarn workspace front build",
+		"build-lib": "yarn workspaces foreach -A run build-lib",
+		"format": "prettier --write \"apps/**/*.{ts,js,tsx,jsx,json}\" \"packages/**/*.{ts,js,tsx,jsx,json}\"",
+		"format:check": "prettier --check \"apps/**/*.{ts,js,tsx,jsx,json}\" \"packages/**/*.{ts,js,tsx,jsx,json}\"",
+		"lint": "eslint \"apps/**/*.{ts,js,tsx,jsx}\" \"packages/**/*.{ts,js,tsx,jsx}\"",
+		"lint:fix": "eslint \"apps/**/*.{ts,js,tsx,jsx}\" \"packages/**/*.{ts,js,tsx,jsx}\" --fix",
+		"clean": "yarn workspaces foreach -A run clean && rm -rf node_modules",
+		"prepare": "husky"
+	},
+	"lint-staged": {
+		"*.{ts,tsx,js,jsx}": [
+			"eslint --fix",
+			"prettier --write"
+		],
+		"*.{json,md,yml,yaml}": [
+			"prettier --write"
+		]
+	},
+	"devDependencies": {
+		"@eslint/js": "^9.18.0",
+		"@nestjs/cli": "^11.0.0",
+		"eslint": "^9.18.0",
+		"eslint-config-prettier": "^10.0.1",
+		"eslint-plugin-prettier": "^5.2.2",
+		"globals": "^17.3.0",
+		"husky": "^9.1.7",
+		"lint-staged": "^16.2.7",
+		"prettier": "^3.4.2",
+		"typescript-eslint": "^8.56.1"
+	}
+}

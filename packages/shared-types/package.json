@@ -1,0 +1,15 @@
+{
+	"name": "@retro/shared-types",
+	"version": "0.0.1",
+	"private": true,
+	"main": "./build/index.js",
+	"types": "./build/index.d.ts",
+	"scripts": {
+		"compile": "tsc --no-emit --project tsconfig.json --incremental false",
+		"build-lib": "tsc --build",
+		"clean": "rm -rf build node_modules"
+	},
+	"devDependencies": {
+		"typescript": "^5.7.3"
+	}
+}

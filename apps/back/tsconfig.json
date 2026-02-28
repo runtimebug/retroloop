@@ -1,0 +1,25 @@
+{
+	"extends": "../../tsconfig.json",
+	"compilerOptions": {
+		// Node.js specific
+		"module": "nodenext",
+		"moduleResolution": "nodenext",
+		"resolvePackageJsonExports": true,
+
+		// NestJS specific
+		"emitDecoratorMetadata": true,
+		"experimentalDecorators": true,
+		"removeComments": true,
+
+		// Output
+		"outDir": "./dist",
+		"baseUrl": "./"
+	},
+	"references": [
+		{
+			"path": "../../packages/shared-types"
+		}
+	],
+	"include": ["src/**/*", "test/**/*"],
+	"exclude": ["node_modules", "dist", "src/database/seed/**/*"]
+}
